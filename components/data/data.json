@@ -1,0 +1,202 @@
+{
+  "common": {
+    "Header": {
+      "logo": "/logo/logo.webp",
+      "logo_text": "LiftCare",
+      "logo_sub": "Lift Maintenance Services",
+      "links": [
+        { "name": "Home", "href": "#home" },
+        { "name": "About Us", "href": "#about" },
+        { "name": "Services", "href": "#services" },
+        { "name": "Why Choose Us", "href": "#why" },
+        { "name": "FAQs", "href": "#faq" },
+        { "name": "Contact Us", "href": "#contact" }
+      ],
+      "phone": "+100000000000",
+      "phone_href": "tel:+100000000000",
+      "menu_open": "Open menu",
+      "menu_close": "Close menu",
+      "nav_label": "Main navigation",
+      "mobile_nav_label": "Mobile navigation",
+      "top_bar": {
+        "emergency_label": "Emergency Call",
+        "phone": "+100000000000",
+        "phone_href": "tel:+100000000000",
+        "email_label": "Send Us Email",
+        "email": "info@xyz.com",
+        "email_href": "mailto:info@xyz.com",
+        "location_label": "Our Location",
+        "address": "123 Education Lane, New York, NY 10001"
+      }
+    },
+    "Footer": {
+      "logo": "/logo/white-logo.webp",
+      "logo_text": "LiftCare",
+      "logo_sub": "Lift Maintenance Services",
+      "phone": "+100000000000",
+      "phone_href": "tel:+100000000000",
+      "email": "info@xyz.com",
+      "email_href": "mailto:info@xyz.com",
+      "address": "123 Education Lane, New York, NY 10001",
+      "copyright": "Copyright © 2026. All rights reserved.",
+      "powered_by": { "name": "Lestow", "href": "https://lestow.com/" },
+      "powered_label": "Powered by"
+    },
+    "BackToTop": { "aria_label": "Back to top" }
+  },
+  "categories": {
+    "Maintenance": {
+      "templateComponents": {
+        "template-1": {
+          "pages": {
+            "home": {
+              "title": "Home",
+              "pageName": "Home",
+              "metadata": {
+                "title": "LiftCare | Reliable Lift Repairing Services",
+                "description": "Expert lift repair, servicing, and modernization for residential and commercial buildings."
+              },
+              "components": [
+                { "key": "HeroSection", "component": "Hero" },
+                { "key": "FeaturesSection", "component": "Features" },
+                { "key": "AboutSection", "component": "About" },
+                { "key": "ServicesSection", "component": "Services" },
+                { "key": "WhySection", "component": "Why" },
+                { "key": "FaqSection", "component": "Faq" },
+                { "key": "ContactSection", "component": "Contact" }
+              ]
+            }
+          },
+          "sections": {
+            "hero": {
+              "id": "home",
+              "eyebrow": "LIFT REPAIR & MAINTENANCE",
+              "title": "Reliable Lift",
+              "title_highlight": "Repairing Services",
+              "description": "Expert lift repair, servicing and troubleshooting to ensure safe, smooth and uninterrupted operation.",
+              "primary_button": "Book a Repair",
+              "primary_href": "#contact",
+              "secondary_button": "Our Services",
+              "secondary_href": "#services",
+              "image": "/img/banner.webp",
+              "image_alt": "Lift technician servicing an elevator control panel"
+            },
+            "features": {
+              "icon": "elevator",
+              "title": "Trusted Lift Care",
+              "items": [
+                { "icon": "support", "title": "Expert", "text": "Certified Team", "badge": "24/7" },
+                { "icon": "calendar", "title": "Quick", "text": "On-site Response" },
+                { "icon": "shield", "title": "Safety", "text": "Comes First" },
+                { "icon": "infinity", "title": "Complete", "text": "Lift Solutions" }
+              ]
+            },
+            "about": {
+              "id": "about",
+              "eyebrow": "ABOUT US",
+              "title": "Your Trusted Partner in",
+              "title_highlight": "Lift Maintenance & Repair",
+              "description": "LiftCare provides expert repair, preventive maintenance, and modernization for homes, offices, and industrial buildings. Our certified technicians respond fast and keep every lift safe, smooth, and fully dependable each day.",
+              "image": "/img/ab2.webp",
+              "image_alt": "Modern elevator lobby",
+              "image_secondary": "/img/ab1.webp",
+              "image_secondary_alt": "Technician servicing a lift panel",
+              "stats": [
+                { "icon": "medal", "value": "15+", "label": "Years Experience" },
+                { "icon": "users", "value": "500+", "label": "Lifts Under Care" },
+                { "icon": "handshake", "value": "200+", "label": "Happy Clients" }
+              ]
+            },
+            "services": {
+              "id": "services",
+              "eyebrow": "OUR SERVICES",
+              "title": "Comprehensive",
+              "title_highlight": "Lift Solutions",
+              "subtitle": "From repair and maintenance to modernization, we offer complete lift solutions for all types of buildings.",
+              "card_href": "#contact",
+              "items": [
+                {
+                  "title": "Lift Repair Services",
+                  "image": "/img/s1.webp",
+                  "alt": "Engineer repairing a lift"
+                },
+                {
+                  "title": "Lift Maintenance",
+                  "image": "/img/s2.webp",
+                  "alt": "Lift maintenance inspection"
+                },
+                {
+                  "title": "Lift Modernization",
+                  "image": "/img/s3.webp",
+                  "alt": "Modern building lobby"
+                },
+                {
+                  "title": "New Lift Installation",
+                  "image": "/img/s4.webp",
+                  "alt": "New lift installation site"
+                }
+              ]
+            },
+            "why": {
+              "id": "why",
+              "eyebrow": "WHY CHOOSE US",
+              "title": "We Deliver Reliable",
+              "title_highlight": "Lift Solutions",
+              "description": "With expertise, quick service and a commitment to safety, we ensure that your lifts remain efficient, compliant and problem-free.",
+              "image": "/img/whychoose.webp",
+              "image_alt": "Engineer planning lift maintenance",
+              "points": [
+                { "icon": "medal", "title": "Experienced Team", "description": "Skilled and certified lift specialists." },
+                { "icon": "wrench", "title": "Quick Response", "description": "Prompt and reliable support." },
+                { "icon": "shield", "title": "Safety First", "description": "Compliant, secure and reliable service." },
+                { "icon": "gear", "title": "Complete Solutions", "description": "Repair, maintenance and modernization under one roof." }
+              ]
+            },
+            "faq": {
+              "id": "faq",
+              "eyebrow": "FAQS",
+              "title": "Frequently Asked",
+              "title_highlight": "Questions",
+              "items": [
+                {
+                  "question": "What services do you offer?",
+                  "answer": "We offer lift repair, preventive maintenance, modernization, and new lift installation for residential and commercial buildings."
+                },
+                {
+                  "question": "Are your technicians certified?",
+                  "answer": "Yes. Our technicians are trained and certified to work on passenger, service, and freight lifts with strict safety procedures."
+                },
+                {
+                  "question": "Do you provide emergency repairing services?",
+                  "answer": "Yes. Our emergency team is available around the clock to restore a stopped or unsafe lift as quickly as possible."
+                },
+                {
+                  "question": "How much do your repairing services cost?",
+                  "answer": "Cost depends on the lift type and the fault. We inspect the site and share a clear quote before any work begins."
+                },
+                {
+                  "question": "Do you offer service for residential or commercial properties?",
+                  "answer": "We service both residential societies and commercial properties, including offices, hospitals, and retail buildings."
+                }
+              ]
+            },
+            "contact": {
+              "id": "contact",
+              "eyebrow": "CONTACT US",
+              "title": "Get in",
+              "title_highlight": "Touch",
+              "description": "Have a question, need a quote, or want to schedule a lift service? Fill out the form below and our team will get back to you shortly.",
+              "first_name_label": "First Name *",
+              "last_name_label": "Last Name *",
+              "email_label": "Email *",
+              "phone_label": "Phone Number *",
+              "subject_label": "Subject *",
+              "message_label": "Message *",
+              "button_text": "Send Message"
+            }
+          }
+        }
+      }
+    }
+  }
+}

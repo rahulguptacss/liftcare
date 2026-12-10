@@ -5,12 +5,30 @@
       "logo_text": "LiftCare",
       "logo_sub": "Lift Maintenance Services",
       "links": [
-        { "name": "Home", "href": "#home" },
-        { "name": "About Us", "href": "#about" },
-        { "name": "Services", "href": "#services" },
-        { "name": "Why Choose Us", "href": "#why" },
-        { "name": "FAQs", "href": "#faq" },
-        { "name": "Contact Us", "href": "#contact" }
+        {
+          "name": "Home",
+          "href": "#home"
+        },
+        {
+          "name": "About Us",
+          "href": "#about"
+        },
+        {
+          "name": "Services",
+          "href": "#services"
+        },
+        {
+          "name": "Why Choose Us",
+          "href": "#why"
+        },
+        {
+          "name": "FAQs",
+          "href": "#faq"
+        },
+        {
+          "name": "Contact Us",
+          "href": "#contact"
+        }
       ],
       "phone": "+100000000000",
       "phone_href": "tel:+100000000000",
@@ -39,10 +57,15 @@
       "email_href": "mailto:info@xyz.com",
       "address": "123 Education Lane, New York, NY 10001",
       "copyright": "Copyright © 2026. All rights reserved.",
-      "powered_by": { "name": "Lestow", "href": "https://lestow.com/" },
+      "powered_by": {
+        "name": "Lestow",
+        "href": "https://lestow.com/"
+      },
       "powered_label": "Powered by"
     },
-    "BackToTop": { "aria_label": "Back to top" }
+    "BackToTop": {
+      "aria_label": "Back to top"
+    }
   },
   "categories": {
     "Maintenance": {
@@ -57,13 +80,34 @@
                 "description": "Expert lift repair, servicing, and modernization for residential and commercial buildings."
               },
               "components": [
-                { "key": "HeroSection", "component": "Hero" },
-                { "key": "FeaturesSection", "component": "Features" },
-                { "key": "AboutSection", "component": "About" },
-                { "key": "ServicesSection", "component": "Services" },
-                { "key": "WhySection", "component": "Why" },
-                { "key": "FaqSection", "component": "Faq" },
-                { "key": "ContactSection", "component": "Contact" }
+                {
+                  "key": "HeroSection",
+                  "component": "Hero"
+                },
+                {
+                  "key": "FeaturesSection",
+                  "component": "Features"
+                },
+                {
+                  "key": "AboutSection",
+                  "component": "About"
+                },
+                {
+                  "key": "ServicesSection",
+                  "component": "Services"
+                },
+                {
+                  "key": "WhySection",
+                  "component": "Why"
+                },
+                {
+                  "key": "FaqSection",
+                  "component": "Faq"
+                },
+                {
+                  "key": "ContactSection",
+                  "component": "Contact"
+                }
               ]
             }
           },
@@ -85,10 +129,27 @@
               "icon": "elevator",
               "title": "Trusted Lift Care",
               "items": [
-                { "icon": "support", "title": "Expert", "text": "Certified Team", "badge": "24/7" },
-                { "icon": "calendar", "title": "Quick", "text": "On-site Response" },
-                { "icon": "shield", "title": "Safety", "text": "Comes First" },
-                { "icon": "infinity", "title": "Complete", "text": "Lift Solutions" }
+                {
+                  "icon": "support",
+                  "title": "Expert",
+                  "text": "Certified Team",
+                  "badge": "24/7"
+                },
+                {
+                  "icon": "calendar",
+                  "title": "Quick",
+                  "text": "On-site Response"
+                },
+                {
+                  "icon": "shield",
+                  "title": "Safety",
+                  "text": "Comes First"
+                },
+                {
+                  "icon": "infinity",
+                  "title": "Complete",
+                  "text": "Lift Solutions"
+                }
               ]
             },
             "about": {
@@ -102,9 +163,21 @@
               "image_secondary": "/img/ab1.webp",
               "image_secondary_alt": "Technician servicing a lift panel",
               "stats": [
-                { "icon": "medal", "value": "15+", "label": "Years Experience" },
-                { "icon": "users", "value": "500+", "label": "Lifts Under Care" },
-                { "icon": "handshake", "value": "200+", "label": "Happy Clients" }
+                {
+                  "icon": "medal",
+                  "value": "15+",
+                  "label": "Years Experience"
+                },
+                {
+                  "icon": "users",
+                  "value": "500+",
+                  "label": "Lifts Under Care"
+                },
+                {
+                  "icon": "handshake",
+                  "value": "200+",
+                  "label": "Happy Clients"
+                }
               ]
             },
             "services": {
@@ -146,10 +219,26 @@
               "image": "/img/whychoose.webp",
               "image_alt": "Engineer planning lift maintenance",
               "points": [
-                { "icon": "medal", "title": "Experienced Team", "description": "Skilled and certified lift specialists." },
-                { "icon": "wrench", "title": "Quick Response", "description": "Prompt and reliable support." },
-                { "icon": "shield", "title": "Safety First", "description": "Compliant, secure and reliable service." },
-                { "icon": "gear", "title": "Complete Solutions", "description": "Repair, maintenance and modernization under one roof." }
+                {
+                  "icon": "medal",
+                  "title": "Experienced Team",
+                  "description": "Skilled and certified lift specialists."
+                },
+                {
+                  "icon": "wrench",
+                  "title": "Quick Response",
+                  "description": "Prompt and reliable support."
+                },
+                {
+                  "icon": "shield",
+                  "title": "Safety First",
+                  "description": "Compliant, secure and reliable service."
+                },
+                {
+                  "icon": "gear",
+                  "title": "Complete Solutions",
+                  "description": "Repair, maintenance and modernization under one roof."
+                }
               ]
             },
             "faq": {

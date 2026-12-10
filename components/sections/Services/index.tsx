@@ -55,7 +55,7 @@ export default function Services({ data }: { data: ServicesSectionData }) {
   }, [index, count]);
 
   return (
-    <section id={data.id} className="scroll-mt-36 overflow-hidden bg-white pt-6 pb-16 sm:pt-8 sm:pb-20">
+    <section id={data.id} className="scroll-mt-36 overflow-hidden bg-white pt-6 pb-8 sm:pt-8 sm:pb-10">
       <div className="mx-auto max-w-6xl px-4">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -108,7 +108,7 @@ export default function Services({ data }: { data: ServicesSectionData }) {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true, amount: 0.3 }}
         transition={{ duration: 0.65, delay: 0.1, ease }}
-        className="mx-auto mt-10 h-[320px] max-w-6xl overflow-hidden sm:h-[336px]"
+        className="mx-auto mt-8 max-w-6xl overflow-hidden"
       >
         <div
           className="flex h-full"
@@ -123,13 +123,13 @@ export default function Services({ data }: { data: ServicesSectionData }) {
           }}
         >
           {loop.map((item, i) => (
-            <article key={`${item.title}-${i}`} className="shrink-0 px-3" style={{ width: card || "100%" }}>
+            <article key={`${item.title}-${i}`} className="shrink-0 px-1.5" style={{ width: card || "100%" }}>
               <button
                 type="button"
                 onClick={goContact}
                 className="block w-full cursor-pointer overflow-hidden rounded-2xl border border-slate-200 bg-white text-left transition-colors duration-300 hover:border-[#ff8500]"
               >
-                <div className="relative m-3 mb-0 overflow-hidden rounded-xl">
+                <div className="relative m-2 mb-0 overflow-hidden rounded-xl">
                   <motion.img
                     src={item.image}
                     alt={item.alt}
@@ -140,13 +140,13 @@ export default function Services({ data }: { data: ServicesSectionData }) {
                     className="h-[210px] w-full object-cover sm:h-[220px]"
                   />
                 </div>
-                <h3 className="px-4 pt-3 text-base font-bold text-[#0b2344]">{item.title}</h3>
+                <h3 className="px-3 pt-2 text-base font-bold text-[#0b2344]">{item.title}</h3>
                 <motion.span
                   initial={{ scaleX: 0 }}
                   whileInView={{ scaleX: 1 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.45, delay: 0.15, ease }}
-                  className="mx-4 mt-2 mb-3 block h-[3px] w-10 origin-left rounded-full bg-[#ff8500]"
+                  className="mx-3 mt-1.5 mb-2.5 block h-[3px] w-10 origin-left rounded-full bg-[#ff8500]"
                 />
               </button>
             </article>

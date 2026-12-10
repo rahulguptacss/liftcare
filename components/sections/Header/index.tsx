@@ -130,7 +130,7 @@ export default function Header({ data }: { data: HeaderData }) {
             <img
               src={data.logo}
               alt={data.logo_text}
-              className="h-[48px] w-auto object-contain sm:h-[58px] lg:h-[66px] xl:h-[74px] 2xl:h-[82px]"
+              className="h-[44px] w-auto object-contain sm:h-[50px] lg:h-[52px] xl:h-[56px] 2xl:h-[60px]"
             />
           </motion.button>
 
@@ -141,22 +141,20 @@ export default function Header({ data }: { data: HeaderData }) {
               const Icon = item.icon;
 
               const body = (
-                <span className="group flex items-center gap-3 xl:gap-5">
+                <span className="group flex items-center gap-2.5 xl:gap-3">
 
-                  {/* CONTACT ICON */}
                   <Icon
                     strokeWidth={1.9}
-                    className="h-8 w-8 shrink-0 text-[#06264b] xl:h-10 xl:w-10 2xl:h-12 2xl:w-12"
+                    className="h-6 w-6 shrink-0 text-[#06264b] xl:h-7 xl:w-7"
                   />
 
-                  {/* CONTACT TEXT */}
-                  <span className="text-left leading-snug">
+                  <span className="text-left leading-tight">
 
-                    <span className="block whitespace-nowrap text-[13px] font-bold text-[#06264b] xl:text-[16px] 2xl:text-[20px]">
+                    <span className="block whitespace-nowrap text-[11px] font-bold text-[#06264b] xl:text-xs 2xl:text-[13px]">
                       {item.label}
                     </span>
 
-                    <span className="mt-1.5 block whitespace-nowrap text-[13px] font-medium text-[#06264b] transition-colors group-hover:text-[#ff8500] xl:text-[16px] 2xl:text-[19px]">
+                    <span className="mt-0.5 block whitespace-nowrap text-[11px] font-medium text-[#06264b] transition-colors group-hover:text-[#ff8500] xl:text-xs 2xl:text-[13px]">
                       {item.value}
                     </span>
 
@@ -177,7 +175,7 @@ export default function Header({ data }: { data: HeaderData }) {
                   className="flex items-center"
                 >
                   {index > 0 && (
-                    <span className="mx-4 h-[44px] w-px bg-[#9ba8b7] xl:mx-7 2xl:mx-9" />
+                    <span className="mx-4 h-8 w-px bg-[#9ba8b7] xl:mx-6 2xl:mx-7" />
                   )}
 
                   {item.href ? (
@@ -230,7 +228,7 @@ export default function Header({ data }: { data: HeaderData }) {
               "polygon(65px 0, 100% 0, 100% 100%, 0 100%)",
           }}
         >
-          <div className="mx-auto flex min-h-[46px] max-w-[1700px] items-center justify-end gap-6 pl-[12%] pr-[8%] xl:min-h-[50px] xl:gap-8 2xl:min-h-[54px]">
+          <div className="mx-auto flex min-h-[38px] max-w-[1700px] items-center justify-end gap-6 pl-[12%] pr-[8%] xl:min-h-[40px] xl:gap-8 2xl:min-h-[42px]">
 
             {data.links.map((link) => {
               const on = active === link.href;
@@ -241,7 +239,7 @@ export default function Header({ data }: { data: HeaderData }) {
                   type="button"
                   onClick={() => go(link.href)}
                   aria-current={on ? "location" : undefined}
-                  className="group relative cursor-pointer whitespace-nowrap py-2.5 text-[14px] font-semibold xl:text-[18px] 2xl:text-[22px]"
+                  className="group relative cursor-pointer whitespace-nowrap py-2 text-[13px] font-semibold xl:text-[15px] 2xl:text-base"
                 >
                   <span
                     className={`transition-colors duration-300 ${

@@ -62,9 +62,13 @@ export default function Hero({ data, features }: { data: HeroSectionData; featur
             transition={{ duration: 0.55, delay: 0.24, ease }}
             className="mt-7 flex flex-wrap gap-3"
           >
-            <motion.button
-              type="button"
-              onClick={() => go(data.primary_href)}
+            <motion.a
+              href={data.primary_href}
+              onClick={(event) => {
+                event.preventDefault();
+                go(data.primary_href);
+                window.history.pushState(null, "", data.primary_href);
+              }}
               whileHover={{ y: -2 }}
               whileTap={{ scale: 0.98 }}
               className="inline-flex cursor-pointer items-center gap-2 rounded-lg bg-[#ff8500] px-5 py-3 text-sm font-bold text-white"
@@ -72,10 +76,14 @@ export default function Hero({ data, features }: { data: HeroSectionData; featur
               <Wrench className="h-4 w-4" />
               {data.primary_button}
               <ArrowRight className="h-4 w-4" />
-            </motion.button>
-            <motion.button
-              type="button"
-              onClick={() => go(data.secondary_href)}
+            </motion.a>
+            <motion.a
+              href={data.secondary_href}
+              onClick={(event) => {
+                event.preventDefault();
+                go(data.secondary_href);
+                window.history.pushState(null, "", data.secondary_href);
+              }}
               whileHover={{ y: -2 }}
               whileTap={{ scale: 0.98 }}
               className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-white/80 px-5 py-3 text-sm font-bold text-white"
@@ -84,7 +92,7 @@ export default function Hero({ data, features }: { data: HeroSectionData; featur
                 <Play className="h-2.5 w-2.5 fill-white" />
               </span>
               {data.secondary_button}
-            </motion.button>
+            </motion.a>
           </motion.div>
         </div>
       </div>
